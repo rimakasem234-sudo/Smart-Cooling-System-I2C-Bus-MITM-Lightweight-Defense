@@ -86,7 +86,6 @@ I2C-Bus-MITM-Lightweight-Defense/
 
 ---
 
-## Contributors
+## Contributor
 
 - **Rima Kasem**
-- **Jhenalyn Subol**
